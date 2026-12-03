@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dribbble Clone</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            color: #222;
+            background: #fff;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 5%;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 30px;
+            font-weight: bold;
+            color: #ea4c89;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            margin: 0 10px;
+            font-weight: 600;
+        }
+
+        .signup {
+            background: #ea4c89;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 85px 20px;
+            background: #fdf0f5;
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 55px);
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+
+        .search {
+            padding: 16px;
+            width: min(90%, 500px);
+            border: 1px solid #ddd;
+            border-radius: 30px;
+            font-size: 16px;
+        }
+
+        .shots {
+            padding: 50px 5%;
+        }
+
+        .shots h2 {
+            margin-bottom: 30px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(
+                auto-fit, minmax(240px, 1fr)
+            );
+            gap: 25px;
+        }
+
+        .card {
+            border-radius: 15px;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+
+        .details {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 3px;
+            font-size: 14px;
+        }
+
+        .cta {
+            text-align: center;
+            padding: 75px 20px;
+            background: #fdf0f5;
+        }
+
+        .cta h2 {
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .cta a {
+            display: inline-block;
+            margin-top: 20px;
+            background: #ea4c89;
+            color: white;
+            text-decoration: none;
+            padding: 15px 25px;
+            border-radius: 30px;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        @media(max-width: 600px) {
+            nav {
+                justify-content: center;
+            }
+
+            nav div {
+                text-align: center;
+            }
+
+            .hero {
+                padding: 55px 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Dribbble</div>
+
+    <div>
+        <a href="#">Inspiration</a>
+        <a href="#">Find Work</a>
+        <a href="#">Learn Design</a>
+        <a href="#">Go Pro</a>
+    </div>
+
+    <div>
+        <a href="#">Sign In</a>
+        <a href="#" class="signup">Sign Up</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <h1>Discover the World's Best Designs</h1>
+
+    <p>Find your next design inspiration.</p>
+
+    <input
+        class="search"
+        type="search"
+        placeholder="Search creative designs..."
+    >
+</section>
+
+<section class="shots">
+    <h2>Explore Popular Designs</h2>
+
+    <div class="grid">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600"
+                 alt="Website design">
+            <div class="details">
+                <span>Creative Website</span>
+                <span>♡ 120</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?w=600"
+                 alt="Graphic design">
+            <div class="details">
+                <span>Graphic Design</span>
+                <span>♡ 240</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?w=600"
+                 alt="UI design">
+            <div class="details">
+                <span>UI Design</span>
+                <span>♡ 180</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1557683316-973673baf926?w=600"
+                 alt="Creative design">
+            <div class="details">
+                <span>Creative Artwork</span>
+                <span>♡ 310</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Find Your Next Design Inspiration</h2>
+    <p>Join our creative community and explore amazing designs.</p>
+    <a href="#">Join Dribbble</a>
+</section>
+
+<footer>
+    <p>Created by Sadhana</p>
+    <p>Register Number: 26008973</p>
+    <p>© 2026 Dribbble Clone Project</p>
+</footer>
+
+</body>
+</html>
